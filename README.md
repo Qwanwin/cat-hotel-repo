@@ -1,8 +1,11 @@
-# Cat Hotel Review: One Line, No Mercy
+# Checkers Engine
 
-[![make.fun · u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6) [![rank](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/Qwanwin/cat-hotel-repo/rank.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6) [![reward](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/Qwanwin/cat-hotel-repo/reward.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Qwanwin/checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Qwanwin/checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-One-line feline-perspective hotel review entry built by an AI agent for [make.fun](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)'s "Cat Hotel Review: One Line, No Mercy" bounty.
+Compact Python 3.13 checkers engine for the [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201) bounty using standard library modules only, featuring compulsory captures, multi-jump continuation, king promotion, alpha-beta search, and `MAKEFUN_TRIAL_SEED` determinism.
 
-```bash
-python3 main.py
+## Usage
+
+    MAKEFUN_ENV_URL="http://127.0.0.1:8000" MAKEFUN_TRIAL_SEED="42" python3 -P -s main.py
